@@ -22,8 +22,8 @@
 
 ### Stats
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fekusatech&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fekusatech&layout=compact&hide_border=true&theme=github_dark" alt="Top languages">
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats">
+  <img height="165" src="./profile/top-langs.svg" alt="Top languages">
 </p>
 
 <p><img src="https://komarev.com/ghpvc/?username=fekusatech&color=000000&style=flat-square&label=Profile+views" alt="Profile views"></p>
